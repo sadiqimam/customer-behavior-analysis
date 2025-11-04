@@ -81,13 +81,6 @@ Key attributes include:
 
 ---
 
-## 🖥️ Dashboard Preview
-*(Insert Power BI screenshot or link here)*  
-Example:  
-[View Power BI Dashboard](#)  
-
----
-
 ## 🚀 How to Run the Project
 1. **Clone the repository**
    ```bash
